@@ -8,4 +8,5 @@ Prior talks:
 
 * Aperiodic tilings
 * Intransitive dice
+* Cellular Automata
 
