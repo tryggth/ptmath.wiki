@@ -6,6 +6,6 @@ Contact info
 
 Prior talks:
 * [Aperiodic tilings](https://github.com/tryggth/ptmath/wiki/Aperiodic-tilings)
-* Intransitive dice
-* Cellular Automata
+* [Intransitive dice](https://github.com/tryggth/ptmath/wiki/Intransitive-dice)
+* Cellular automata
 
