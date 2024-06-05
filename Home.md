@@ -5,8 +5,7 @@ Contact info
 * Email: tryggth2009@gmail.com
 
 Prior talks:
-
-* Aperiodic tilings
+* [Aperiodic tilings](https://github.com/tryggth/ptmath/wiki/Aperiodic-tilings)
 * Intransitive dice
 * Cellular Automata
 
