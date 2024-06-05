@@ -1,1 +1,1 @@
-Cellular automata
+# Cellular automata
