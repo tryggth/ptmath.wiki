@@ -4,6 +4,8 @@ Welcome to the ptmath wiki!
 * Phone: 206-679-3760
 * Email: tryggth2009@gmail.com
 
+## Possible topic [list](https://docs.google.com/spreadsheets/d/1wpN4vJDClix0-67B6JsXYTfe7UwvYi7TWN_ScYApsGk/edit?gid=0#gid=0)
+
 ## Prior talks
 * [Aperiodic tilings](https://github.com/tryggth/ptmath/wiki/Aperiodic-tilings)
 * [Intransitive dice](https://github.com/tryggth/ptmath/wiki/Intransitive-dice)
