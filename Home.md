@@ -12,9 +12,8 @@ Welcome to the ptmath wiki!
 * [Cellular automata](https://github.com/tryggth/ptmath/wiki/Cellular-automata)
 * [P-adic numbers](https://github.com/tryggth/ptmath/wiki/P-adic-numbers)
 * [Ostrowski's Theorem](https://github.com/tryggth/ptmath/wiki/ostrowski)
-
-
-## Upcoming talks
 * [Cut and choose protocol](https://github.com/tryggth/ptmath/wiki/cut-and-choose)
 
+## Upcoming talks
+* [Math Potpourri](https://github.com/tryggth/ptmath/wiki/cut-and-choose)
 
