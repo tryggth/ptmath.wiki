@@ -15,5 +15,5 @@ Welcome to the ptmath wiki!
 * [Cut and choose protocol](https://github.com/tryggth/ptmath/wiki/cut-and-choose)
 
 ## Upcoming talks
-* [Math Potpourri](https://github.com/tryggth/ptmath/wiki/cut-and-choose)
+* [Math Potpourri](https://github.com/tryggth/ptmath/wiki/potpourri)
 
