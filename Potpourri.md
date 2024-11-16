@@ -1,5 +1,6 @@
-Tuesday, November 19th
+When: Tuesday, November 19th, 7-9PM
 
-7-9PM
+Where: 2219 Sherman Street, Port Townsend
 
-2219 Sherman Street, Port Townsend
+
+
