@@ -1,6 +1,7 @@
 Welcome to the ptmath wiki!
 
 ## Contact info
+* Jim Walters
 * Phone: 206-679-3760
 * Email: tryggth2009@gmail.com
 
