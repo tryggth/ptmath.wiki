@@ -15,7 +15,7 @@ Welcome to the ptmath wiki!
 * [Ostrowski's Theorem](https://github.com/tryggth/ptmath/wiki/ostrowski)
 * [Cut and choose protocol](https://github.com/tryggth/ptmath/wiki/cut-and-choose)
 * [Math Potpourri](https://github.com/tryggth/ptmath/wiki/potpourri)
-* [Math Hats, Ruler and Compass](https://github.com/tryggth/ptmath/wiki/potpourri)
+* [Hats, Ruler and Compass](https://github.com/tryggth/ptmath/wiki/potpourri)
 
 ## Upcoming talks
 * [Godel, Escher and Bach](https://github.com/tryggth/ptmath/wiki/geb)
