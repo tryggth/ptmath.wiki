@@ -16,7 +16,11 @@ Welcome to the ptmath wiki!
 * [Cut and choose protocol](https://github.com/tryggth/ptmath/wiki/cut-and-choose)
 * [Math Potpourri](https://github.com/tryggth/ptmath/wiki/potpourri)
 * [Hats, Ruler and Compass](https://github.com/tryggth/ptmath/wiki/potpourri)
+* [Godel, Escher and Bach](https://github.com/tryggth/ptmath/wiki/geb)
+* [Creating Opportunities to Think Like a Mathematician:  Exploring on Classroom Possibilities](https://github.com/tryggth/ptmath/wiki/class)
 
 ## Upcoming talks
-* [Godel, Escher and Bach](https://github.com/tryggth/ptmath/wiki/geb)
+
+* [Bernoulli Numbers](https://github.com/tryggth/ptmath/wiki/bernoulli)
+
 
