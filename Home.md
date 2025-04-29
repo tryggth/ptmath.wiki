@@ -17,7 +17,7 @@ Welcome to the ptmath wiki!
 * [Math Potpourri](https://github.com/tryggth/ptmath/wiki/potpourri)
 * [Hats, Ruler and Compass](https://github.com/tryggth/ptmath/wiki/hats)
 * [Godel, Escher and Bach](https://github.com/tryggth/ptmath/wiki/geb)
-* [Creating Opportunities to Think Like a Mathematician:  Exploring on Classroom Possibilities](https://github.com/tryggth/ptmath/wiki/class)
+* [Creating Opportunities to Think Like a Mathematician:  Exploring on Classroom Possibilities](https://github.com/tryggth/ptmath/blob/main/talk-docs/class/Davenport.RecreationalMath.FINAL.3.25.25.updated%20.pdf)
 
 ## Upcoming talks
 
