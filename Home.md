@@ -21,6 +21,6 @@ Welcome to the ptmath wiki!
 
 ## Upcoming talks
 
-* [Bernoulli Numbers](https://github.com/tryggth/ptmath/wiki/bernoulli)
+* [Bernoulli Numbers](https://github.com/tryggth/ptmath/blob/main/talk-docs/bernoulli/poster-print.png)
 
 
