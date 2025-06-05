@@ -18,9 +18,10 @@ Welcome to the ptmath wiki!
 * [Hats, Ruler and Compass](https://github.com/tryggth/ptmath/wiki/hats)
 * [Godel, Escher and Bach](https://github.com/tryggth/ptmath/blob/main/talk-docs/geb/poster-print.png)
 * [Creating Opportunities to Think Like a Mathematician:  Exploring on Classroom Possibilities](https://github.com/tryggth/ptmath/blob/main/talk-docs/class/Davenport.RecreationalMath.FINAL.3.25.25.updated%20.pdf)
+* [Bernoulli Numbers](https://github.com/tryggth/ptmath/blob/main/talk-docs/bernoulli/poster-print.png)
+* [Category Theory and Pythagorean Triples](https://github.com/tryggth/ptmath/wiki/cat)
 
 ## Upcoming talks
 
-* [Bernoulli Numbers](https://github.com/tryggth/ptmath/blob/main/talk-docs/bernoulli/poster-print.png)
 
 
