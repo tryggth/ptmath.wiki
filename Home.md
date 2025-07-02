@@ -20,6 +20,7 @@ Welcome to the ptmath wiki!
 * [Creating Opportunities to Think Like a Mathematician:  Exploring on Classroom Possibilities](https://github.com/tryggth/ptmath/blob/main/talk-docs/class/Davenport.RecreationalMath.FINAL.3.25.25.updated%20.pdf)
 * [Bernoulli Numbers](https://github.com/tryggth/ptmath/blob/main/talk-docs/bernoulli/poster-print.png)
 * [Category Theory and Pythagorean Triples](https://github.com/tryggth/ptmath/wiki/Category-Theory-and-Pythagorean-Triples)
+* [AI in Mathematics](https://github.com/tryggth/ptmath/wiki/AI)
 
 ## Upcoming talks
 
