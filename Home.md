@@ -6,6 +6,7 @@ Welcome to the ptmath wiki!
 * Email: tryggth2009@gmail.com
 
 ## Possible topic [list](https://docs.google.com/spreadsheets/d/1wpN4vJDClix0-67B6JsXYTfe7UwvYi7TWN_ScYApsGk/edit?gid=0#gid=0)
+## Wiki [TODO](https://github.com/tryggth/ptmath/wiki/TODO)
 
 ## Meetings
 Meetings are held on the last Tuesday of the month.
