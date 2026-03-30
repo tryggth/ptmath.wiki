@@ -1,1 +1,1 @@
-Joth's [paper](https://github.com/tryggth/ptmath/blob/main/Talk_Hensel_Ostrowski_v2.pdf)
+Joth's paper
