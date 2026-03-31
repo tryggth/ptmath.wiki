@@ -2,9 +2,10 @@
 Date: February 24, 2026
 
 ## The Three Faces of Fano: A Journey to the Universal Object
-This meeting featured a comprehensive demonstration guide for a "ladder of abstraction" activity.
+This meeting featured a comprehensive demonstration guide and an interactive dashboard for a "ladder of abstraction" activity.
 
 * **Guide**: [Recreational Math Demonstration Master Guide](https://github.com/tryggth/ptmath/blob/main/talk-docs/fano/Recreational-Math-Demonstration-Master-Guide.pdf)
+* **Interactive Dashboard**: [The Three Faces of Fano (Interactive)](https://htmlpreview.github.io/?https://github.com/tryggth/ptmath/blob/main/talk-docs/fano/The-Three-Faces-of-Fano.html) ([Direct Link](https://github.com/tryggth/ptmath/blob/main/talk-docs/fano/The-Three-Faces-of-Fano.html))
 
 ### Abstract
 A self-contained guide for a 45-60 minute recreational math session that translates a tangible tabletop logic puzzle into projective geometry and graph theory, culminating in an intuitive understanding of Morita Equivalence.
