@@ -12,7 +12,8 @@ Welcome to the ptmath wiki!
 Meetings are held on the last Tuesday of the month.
 
 ### 2026
-* **June 30**: [Puzzles, Euclidean Algorithm, and Philosophy of Mathematics](https://github.com/tryggth/ptmath/wiki/June-30-2026-Meeting) (Upcoming, 6:00 PM - 8:00 PM)
+* **July 28**: [Next Meeting](https://github.com/tryggth/ptmath/wiki/July-28-2026-Meeting) (Upcoming, 6:00 PM - 8:00 PM - Topics to be decided)
+* **June 30**: [Puzzles, Euclidean Algorithm, and Philosophy of Mathematics](https://github.com/tryggth/ptmath/wiki/June-30-2026-Meeting)
 * **May 26**: [Julia Sets and Solving Polyominoe Puzzles](https://github.com/tryggth/ptmath/wiki/May-26-2026-Meeting)
 * **April 28**: ["Harvey" (Fibonacci Triangle Problem) and Primitive Pythagorean Triples](https://github.com/tryggth/ptmath/wiki/April-28-2026-Meeting)
 * **March 31**: [Puzzles, Number Theory, and Particle Dynamics Simulation Library](https://github.com/tryggth/ptmath/wiki/March-31-2026-Meeting)
