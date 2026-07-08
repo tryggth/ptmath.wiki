@@ -12,6 +12,8 @@ This meeting covered logic puzzles in graph theory, evaluations of local large l
 ### 1. Rabbit Holes, Graph Theory, and Paley Tournaments
 Presented by **John** (adapted from *Who's the Boss?* by Jack Murtagh in Scientific American).
 
+* **Slides**: [Paley's Tournament Presentation (PDF)](https://github.com/tryggth/ptmath/blob/main/talk-docs/paley/PaleysTournament.pptx.pdf)
+
 * **The "Boss" Puzzle**: 
   In a single round-robin tournament (where every player faces every other player once and games cannot end in a tie), we call a player a **boss** if every other player in the tournament either lost directly to them (first-degree win) or lost to someone who lost to them (second-degree win).
 * **Key Theorems & Properties**:
@@ -36,6 +38,8 @@ Presented by **John** (adapted from *Who's the Boss?* by Jack Murtagh in Scienti
 
 ### 2. Evaluative Study of Local LLMs on the 4k+1 Theorem
 Presented by **Joth** (adapted from *Not Ready for Prime Time 3*).
+
+* **Slides**: [Not Ready for Prime Time 3 Presentation (PDF)](https://github.com/tryggth/ptmath/blob/main/talk-docs/twosquares/Nor%20Ready%20for%20Prime%20Time%203.pdf)
 
 This presentation evaluated the performance of local math-focused LLMs running on tower hardware (AMD Threadripper Pro 24-core, 128GB RAM, Nvidia RTX 4090, 29TB Storage, Linux Mint) using Ollama. The models tested were `qwen2.5-coder:32b` and `deepseek-r1:32b`. 
 
@@ -100,3 +104,10 @@ The following table contains additional examples of the modified Euclidean algor
 | **174714061** *(alt)* | 13217.94 | 16008901 | 11994 | 5555 | 8 | $143856036 + 30858025 = 174714061$ |
 | **439673081** | 20968.38 | 211762726 | 19795 | 6916 | 9 | $391842025 + 47831056 = 439673081$ |
 | **999999937** | 31622.78 | 477881035 | 30336 | 8929 | 10 | $920273536 + 79727041 = 999999937$ |
+
+---
+
+### 4. Philosophy of Mathematics
+This session featured an interactive activity where participants explored their own mathematical philosophies using a decision-making flowchart. Starting with fundamental ontological questions, players navigated paths corresponding to different viewpoints—like Platonism, Logicism, Formalism, Intuitionism, and Fictionalism.
+
+* **Flowchart**: [Mathematical Philosophies Decision Tree (PDF)](https://github.com/tryggth/ptmath/blob/main/talk-docs/philosophy/mathematical_philosophies_flowchart.pdf)
